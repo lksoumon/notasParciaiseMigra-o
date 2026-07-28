@@ -6,6 +6,8 @@
 // @author       Lucas Monteiro
 // @match        http://sigeduca.seduc.mt.gov.br/ged/hwmlancaavaliacaonotahab.aspx?*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=gov.br
+// @updateURL    https://github.com/lksoumon/notasParciaiseMigra-o/raw/refs/heads/main/notasParciais.user.js
+// @downloadURL  https://github.com/lksoumon/notasParciaiseMigra-o/raw/refs/heads/main/notasParciais.user.js
 // @grant        none
 // ==/UserScript==
 
