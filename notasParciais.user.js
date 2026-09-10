@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Notas Parciais e Justificativas SIGEDUCA
 // @namespace    http://tampermonkey.net/
-// @version      v2.2
+// @version      v2.3
 // @description  Automação para lançamento de notas e justificativas no SIGEDUCA (UI em Cards e Nomes Dinâmicos)
 // @author       Lucas Monteiro
 // @match        http://sigeduca.seduc.mt.gov.br/ged/hwmlancaavaliacaonotahab.aspx?*
@@ -592,7 +592,7 @@
                 let imgElem = document.getElementById("W0135vIMGINCLUIDOALTERADO_" + iAluno);
 
                 if (notaElem && imgElem && notaElem.value == "0,00" && imgElem.src.includes("bola_branca.png")){
-                    notaElem.value = "6,06";
+                    notaElem.value = "6";
                 }
             }
             document.getElementsByClassName("btnConfirmar")[0].click();
